@@ -1,0 +1,38 @@
+query CartInput {
+  cart {
+    lines {
+      id
+      quantity
+      cost {
+        amountPerQuantity {
+          amount
+          currencyCode
+        }
+      }
+      group: attribute(key: "_comu_group") {
+        value
+      }
+      offer: attribute(key: "_comu_offer") {
+        value
+      }
+      gift: attribute(key: "_comu_gift") {
+        value
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          id
+          product {
+            id
+            metafield(namespace: "comu", key: "bundle_config") {
+              jsonValue
+            }
+          }
+        }
+      }
+    }
+  }
+  discount {
+    discountClasses
+  }
+}

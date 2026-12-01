@@ -13,6 +13,7 @@ export type BundleGift = {
 export type BundleOffer = {
   id: string;
   title?: string;
+  badge?: string;
   gift_label?: string;
   product_ids: number[];
   tiers: BundleTier[];
@@ -125,6 +126,7 @@ export function validateOffer(raw: unknown, productId: number): ValidationResult
     product_ids: Array.from(new Set(productIds)),
     tiers,
     ...(typeof input.title === "string" && input.title.trim() ? { title: input.title.trim() } : {}),
+    ...(typeof input.badge === "string" && input.badge.trim() ? { badge: input.badge.trim() } : {}),
     ...(typeof input.gift_label === "string" && input.gift_label.trim()
       ? { gift_label: input.gift_label.trim() }
       : {}),

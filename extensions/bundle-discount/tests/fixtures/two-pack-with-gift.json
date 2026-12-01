@@ -1,0 +1,163 @@
+{
+  "cart": {
+    "lines": [
+      {
+        "id": "gid://shopify/CartLine/1",
+        "quantity": 1,
+        "cost": {
+          "amountPerQuantity": {
+            "amount": "169.99",
+            "currencyCode": "USD"
+          }
+        },
+        "group": {
+          "value": "g1"
+        },
+        "offer": {
+          "value": "multipack"
+        },
+        "gift": null,
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/49075088228603",
+          "product": {
+            "id": "gid://shopify/Product/15441166795003",
+            "metafield": {
+              "jsonValue": {
+                "id": "multipack",
+                "product_ids": [
+                  15441166795003
+                ],
+                "tiers": [
+                  {
+                    "qty": 1
+                  },
+                  {
+                    "qty": 2,
+                    "percent_off": 10
+                  },
+                  {
+                    "qty": 3,
+                    "percent_off": 15
+                  }
+                ],
+                "gift": {
+                  "variant_id": 68424271429883,
+                  "qty": 1,
+                  "min_qty": 2
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/CartLine/2",
+        "quantity": 1,
+        "cost": {
+          "amountPerQuantity": {
+            "amount": "169.99",
+            "currencyCode": "USD"
+          }
+        },
+        "group": {
+          "value": "g1"
+        },
+        "offer": {
+          "value": "multipack"
+        },
+        "gift": null,
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/49075088261371",
+          "product": {
+            "id": "gid://shopify/Product/15441166795003",
+            "metafield": {
+              "jsonValue": {
+                "id": "multipack",
+                "product_ids": [
+                  15441166795003
+                ],
+                "tiers": [
+                  {
+                    "qty": 1
+                  },
+                  {
+                    "qty": 2,
+                    "percent_off": 10
+                  },
+                  {
+                    "qty": 3,
+                    "percent_off": 15
+                  }
+                ],
+                "gift": {
+                  "variant_id": 68424271429883,
+                  "qty": 1,
+                  "min_qty": 2
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/CartLine/3",
+        "quantity": 1,
+        "cost": {
+          "amountPerQuantity": {
+            "amount": "169.99",
+            "currencyCode": "USD"
+          }
+        },
+        "group": {
+          "value": "g1"
+        },
+        "offer": {
+          "value": "multipack"
+        },
+        "gift": {
+          "value": "1"
+        },
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/68424271429883",
+          "product": {
+            "id": "gid://shopify/Product/15441166795003",
+            "metafield": {
+              "jsonValue": {
+                "id": "multipack",
+                "product_ids": [
+                  15441166795003
+                ],
+                "tiers": [
+                  {
+                    "qty": 1
+                  },
+                  {
+                    "qty": 2,
+                    "percent_off": 10
+                  },
+                  {
+                    "qty": 3,
+                    "percent_off": 15
+                  }
+                ],
+                "gift": {
+                  "variant_id": 68424271429883,
+                  "qty": 1,
+                  "min_qty": 2
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "discount": {
+    "discountClasses": [
+      "PRODUCT"
+    ]
+  }
+}

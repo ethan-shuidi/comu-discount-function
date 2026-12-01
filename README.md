@@ -98,6 +98,18 @@ The Function logic is in
 `extensions/bundle-discount/tests/bundle.test.js`. The test suite uses USD, JPY
 and a fixed-total tier so currency scale and rounding stay covered.
 
+Run the built WASM against the sample cart (two main lines + one gift):
+
+```bash
+shopify app function build --path extensions/bundle-discount
+shopify app function run \
+  --path extensions/bundle-discount \
+  --input "$(pwd)/extensions/bundle-discount/tests/fixtures/two-pack-with-gift.json"
+```
+
+Expected output: two fixed-amount candidates of `17.00` and one 100% candidate
+on the gift line.
+
 ## Notes / limits
 
 - The automatic discount applies store-wide, but only lines carrying
